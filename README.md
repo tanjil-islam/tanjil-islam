@@ -95,6 +95,7 @@
 - ✅ **Data Structures in JavaScript** — Packt, Coursera (2025)
 - ✅ **National Skills Certificate in Web Design – Level 3** — (NSDA Certificate)
 - ✅ **Frontend Developer (React) Certificate** — hackerrank
+- ✅ **SQL (Advanced) Certificate** — hackerrank
 
 ---
 
